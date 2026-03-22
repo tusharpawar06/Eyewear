@@ -1,0 +1,42 @@
+.hero {
+  position: relative;
+  height: calc(100vh - 80px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: white;
+}
+
+.hero-bg-text {
+  position: absolute;
+  font-size: 160px;
+  font-weight: 800;
+  letter-spacing: 0.4em;
+  color: rgba(0, 0, 0, 0.06);
+  text-transform: uppercase;
+  z-index: 1;
+  user-select: none;
+}
+
+.hero-image-wrapper {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-image {
+  width: 1200px;
+  max-width: 90%;
+  filter: drop-shadow(0 30px 40px rgba(0, 0, 0, 0.08));
+  transition: transform 1.2s ease, filter 0.6s ease;
+}
+
+.hero-image-wrapper:hover .hero-image {
+  transform: scale(1.06);
+  filter: drop-shadow(0 40px 55px rgba(0, 0, 0, 0.12));
+}
+
+/* Fade-in animation */
+.fade-in {
+  animation: fadeUp 1.2s ease forwards;
+}
